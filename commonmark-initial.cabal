@@ -1,6 +1,6 @@
 cabal-version:      3.0
 name:               commonmark-initial
-version:            0.1.0.1
+version:            0.1.1.0
 synopsis:           An initial encoding of the CommonMark language
 description:
   This library provides an initial encoding of the CommonMark language
@@ -31,7 +31,7 @@ library
     exposed-modules:  Commonmark.Initial
     build-depends:
         base >=4.17.2.1 && <4.23,
-        commonmark ^>=0.2.6.1,
+        commonmark >=0.2.6.1 && <0.4,
         deriving-compat ^>=0.6.7,
         free ^>=5.2,
         text >=2.0.2 && <2.2
@@ -45,7 +45,7 @@ test-suite commonmark-initial-test
     other-modules:    Commonmark.InitialTest
     build-depends:
         base >=4.17.2.1 && <4.23,
-        commonmark ^>=0.2.6.1,
+        commonmark >=0.2.6.1 && <0.4,
         commonmark-extensions ^>=0.2.6,
         dwergaz ^>=0.3.1.0,
         parsec ^>=3.1.16.1,
